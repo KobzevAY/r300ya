@@ -1,5 +1,10 @@
 # Changelog
 
+## r300ya 0.10.1
+
+- Updated the DESCRIPTION title and software name formatting as
+  requested by CRAN.
+
 ## r300ya 0.10.0
 
 - Fixed parsing of the retelling page: 300.ya.ru changed its markup, and

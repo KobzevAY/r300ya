@@ -10,14 +10,14 @@
 Source:
 [`DESCRIPTION`](https://github.com/KobzevAY/r300ya/blob/master/DESCRIPTION)
 
-Kobzev A (2026). *r300ya: R Interface to the Yandex Service for
-Retelling Texts with YandexGPT*. R package version 0.10.0,
+Kobzev A (2026). *r300ya: Interface to the 'Yandex' Service for
+Retelling Texts with 'YandexGPT'*. R package version 0.10.1,
 <https://kobzevay.github.io/r300ya/>.
 
     @Manual{,
-      title = {r300ya: R Interface to the Yandex Service for Retelling Texts with YandexGPT},
+      title = {r300ya: Interface to the 'Yandex' Service for Retelling Texts with 'YandexGPT'},
       author = {Andrey Kobzev},
       year = {2026},
-      note = {R package version 0.10.0},
+      note = {R package version 0.10.1},
       url = {https://kobzevay.github.io/r300ya/},
     }
