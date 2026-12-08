@@ -1,6 +1,6 @@
 Package: r300ya
-Title: R Interface to the Yandex Service for Retelling Texts with YandexGPT
-Version: 0.10.0
+Title: Interface to the 'Yandex' Service for Retelling Texts with 'YandexGPT'
+Version: 0.10.1
 Authors@R:
     person("Andrey", "Kobzev", email = "kobzev.andrew@gmail.com",
            role = c("aut", "cre"),

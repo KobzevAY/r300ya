@@ -1,3 +1,11 @@
+## Resubmission
+
+This is a resubmission addressing the reviewer's comments:
+
+* Removed the redundant 'R' at the start of the Title.
+* Put 'Yandex' and 'YandexGPT' in single quotes in the Title.
+  'YandexGPT' was already quoted in the Description.
+
 ## Test environments
 
 * local Windows 10, R 4.5.1
